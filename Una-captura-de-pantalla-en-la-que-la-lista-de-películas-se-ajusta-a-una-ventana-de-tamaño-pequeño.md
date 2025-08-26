@@ -1,1 +1,1 @@
-![Imagen de WhatsApp 2025-08-25 a las 23 51 44_54132103](https://github.com/user-attachments/assets/89f55449-7843-4b38-a6b8-d1e0a485b25c)
+<img width="1823" height="855" alt="image" src="https://github.com/user-attachments/assets/de60b7ab-29be-4f90-9587-c89c7859f9f7" />
